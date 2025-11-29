@@ -1,0 +1,4 @@
+[
+  "tests/test_basic.py::test_run_generates_reports",
+  "tests/test_basic.py::test_sample_csv_exists"
+]
